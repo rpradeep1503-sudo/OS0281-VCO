@@ -1,0 +1,13 @@
+# Normalise line endings so Linux shell scripts always work
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+Makefile text eol=lf
+
+# Binary artefacts
+*.gds binary
+*.lyrdb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.raw binary
