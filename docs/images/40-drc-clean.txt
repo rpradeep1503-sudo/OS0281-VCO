@@ -1,0 +1,12 @@
+SCL C1D DRC REPORT
+==================
+Design GDS  : OS0281_VCO_03122026_v0.gds
+Top cell    : OS0281
+DRC deck    : /opt/pdks/SCL_1.2_µm_PDK/SCL_C1D_PDK_17092026/Analog_C1D/Open_Source_SCL_1.2micron_PDK/Open_Source_SCL_1.2micron_PDK/open_source_scl_c1d/open_pdks/scl_c1d/libs.tech/klayout/tech/drc/c1d_drc.drc
+Run date    : 2026-12-03T06:19:25Z
+RDB file    : OS0281_VCO_03122026_v0_drc.lyrdb
+Violations  : 0
+
+Categories  :
+
+RESULT      : PASS - 0 DRC violations

@@ -1,0 +1,5 @@
+MD5 report: ./reports/OS0281_VCO_03122026_v0.gds.md5
+39d8bfcb163c03555d271b9570c49f69  OS0281_VCO_03122026_v0.gds
+
+Actual checksum:
+39d8bfcb163c03555d271b9570c49f69  gds/OS0281_VCO_03122026_v0.gds
