@@ -38,6 +38,12 @@ SCL 1 mm × 1 mm pad frame.
 
 ## Block diagram
 
+![OS0281 block diagram](docs/images/architecture.svg)
+
+Signal chain: `VCTRL` sets the bias current of the current-starved inverter
+stages in a five-stage ring oscillator → the VCO output is divided by 16 using
+four `DFCL11` flip-flops → an `INVR02` buffer drives `PAD3`.
+
 ## Layout
 
 ![Full die](docs/images/30-layout-full.png)
@@ -45,11 +51,6 @@ SCL 1 mm × 1 mm pad frame.
 
 ![Pad corner](docs/images/31-layout-pads.png)
 *Silicon-number marking and SCL orientation logo.*
-![OS0281 block diagram](docs/images/architecture.svg)
-
-Signal chain: `VCTRL` sets the bias current of the current-starved inverter
-stages in a five-stage ring oscillator → the VCO output is divided by 16 using
-four `DFCL11` flip-flops → an `INVR02` buffer drives `PAD3`.
 
 ## Frequency vs tuning voltage
 
