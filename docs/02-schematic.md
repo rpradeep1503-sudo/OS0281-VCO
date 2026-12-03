@@ -75,3 +75,8 @@ The extracted layout netlist and the schematic netlist must use the **same top
 cell name** for LVS. The final LVS run used `OS0281.cdl` with the top renamed to
 `OS0281`; keep that file next to the schematic sources so the check is
 reproducible.
+
+## Figures
+
+![VCO core schematic](images/11-schematic-vco.png)
+*Five-stage current-starved ring VCO with VCTRL bias network.*
