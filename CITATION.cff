@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this design, please cite it as below."
+title: "OS0281: Current-Starved Ring VCO with Divide-by-16"
+abstract: >-
+  An open-source analog/mixed-signal test chip in the SCL C1D 1.2 µm CMOS
+  process: a five-stage current-starved ring VCO with a divide-by-16 output,
+  fabricated through the NIELIT/SCL open-source silicon shuttle.
+authors:
+  - family-names: "R"
+    given-names: "Pradeep"
+    affiliation: "Mahendra Institute of Technology"
+version: "v0"
+date-released: "2026-12-03"
+license: "CERN-OHL-W-2.0"
+repository-code: "https://github.com/<your-username>/OS0281-VCO"
+keywords:
+  - ring oscillator
+  - VCO
+  - current-starved
+  - divide-by-16
+  - SCL C1D
+  - open-source silicon
+  - NIELIT

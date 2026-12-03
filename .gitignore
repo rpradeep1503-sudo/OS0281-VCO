@@ -1,0 +1,45 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Simulation scratch
+*.raw
+*.tr0
+*.ic0
+*.tmp
+*.bak
+pex_debug/
+*.spice.pex
+rcx_out/
+
+# Magic / KLayout scratch
+*.ext
+*.sim
+*.nodes
+*.al
+*.lyrdb
+*.gds.tmp
+
+# Do not commit generated backups or dated snapshots
+backup/
+*_prelogo.gds
+*_presnap.gds
+release/
+
+# Never commit credentials or local paths
+.env
+scripts/env.local.sh
+*.key
+*.pem
