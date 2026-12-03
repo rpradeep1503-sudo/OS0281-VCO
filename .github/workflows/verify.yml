@@ -1,0 +1,29 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  artifacts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: GDS checksum
+        run: |
+          cd gds
+          md5sum -c ../reports/OS0281_VCO_03122026_v0.gds.md5
+
+      - name: DRC report is clean
+        run: grep -q "0 DRC violations" docs/images/40-drc-clean.txt
+
+      - name: LVS matched
+        run: grep -qi "Netlists match" docs/images/41-lvs-match.txt
+
+      - name: No private submission form
+        run: |
+          if git ls-files | grep -iE 'signed|tapeout.*\.pdf'; then
+            echo "private submission form is committed"
+            exit 1
+          fi
