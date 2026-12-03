@@ -12,7 +12,7 @@ authors:
 version: "v0"
 date-released: "2026-12-03"
 license: "CERN-OHL-W-2.0"
-repository-code: "https://github.com/<your-username>/OS0281-VCO"
+repository-code: "https://github.com/rpradeep1503-sudo/OS0281-VCO"
 keywords:
   - ring oscillator
   - VCO

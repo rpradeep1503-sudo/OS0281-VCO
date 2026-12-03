@@ -111,7 +111,7 @@ OS0281-VCO/
 ## Quick start (Linux)
 
 ```bash
-git clone https://github.com/<your-username>/OS0281-VCO.git
+git clone https://github.com/rpradeep1503-sudo/OS0281-VCO.git
 cd OS0281-VCO
 
 # Point at the SCL PDK installed on your machine
