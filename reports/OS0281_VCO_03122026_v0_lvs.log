@@ -1,0 +1,9 @@
+2026-12-03 11:49:22 +0530: Starting running SCL C1D Klayout LVS runset on /home/echiphub/projects/vco/layout/OS0281_VCO_03122026_v0.gds with top cell OS0281
+2026-12-03 11:49:22 +0530: deep mode is enabled.
+2026-12-03 11:49:22 +0530: Netlist file: /home/echiphub/projects/vco/layout/OS0281.cdl
+2026-12-03 11:49:22 +0530: Extracted netlist file: /home/echiphub/projects/vco/layout/OS0281_VCO_03122026_v0_ext.cir
+2026-12-03 11:49:22 +0530: Final report: /home/echiphub/projects/vco/layout/OS0281_VCO_03122026_v0.lvsdb
+2026-12-03 11:49:22 +0530: LVS Total Run time 0.821417 seconds
+2026-12-03 11:49:22 +0530: ==========================================
+2026-12-03 11:49:22 +0530: INFO : Congratulations! Netlists match.
+2026-12-03 11:49:22 +0530: ==========================================

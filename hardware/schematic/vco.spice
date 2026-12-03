@@ -1,0 +1,56 @@
+* 5-stage current-starved VCO
+.lib $PDK_ROOT/$PDK/libs.tech/ngpsice/model/hspice/models49/header.lib NOM
+.subckt pm d g s b W=14u L=1.5u mm=1
+M1 d g s b P W={W} L={L}
++ ad={W*3.9e-6} as={W*3.9e-6} pd={2*(W+3.9e-6)} ps={2*(W+3.9e-6)} m={mm}
+.ends
+.subckt nm d g s b W=7u L=1.2u mm=1
+M1 d g s b N W={W} L={L}
++ ad={W*3.9e-6} as={W*3.9e-6} pd={2*(W+3.9e-6)} ps={2*(W+3.9e-6)} m={mm}
+.ends
+.subckt stage in out pb vc vdd vss
+Xps sp pb vdd vdd pm W=28u L=2u
+Xp out in sp vdd pm
+Xn out in sn vss nm
+Xns sn vc vss vss nm W=14u L=2u
+.ends
+.subckt stage_en in en out pb vc vdd vss
+Xps sp pb vdd vdd pm W=28u L=2u
+Xp1 out in sp vdd pm
+Xp2 out en sp vdd pm
+Xn1 out in mid vss nm W=14u
+Xn2 mid en sn vss nm W=14u
+Xns sn vc vss vss nm W=14u L=2u
+.ends
+.subckt inv in out vdd vss k=1
+Xp out in vdd vdd pm mm={k}
+Xn out in vss vss nm mm={k}
+.ends
+* bias
+Xbn pb vctrl 0 0 nm W=14u L=2u
+Xbp pb pb vdd vdd pm W=28u L=2u
+* ring
+X1 n5 en n1 pb vctrl vdd 0 stage_en
+X2 n1 n2 pb vctrl vdd 0 stage
+X3 n2 n3 pb vctrl vdd 0 stage
+X4 n3 n4 pb vctrl vdd 0 stage
+X5 n4 n5 pb vctrl vdd 0 stage
+* output buffer
+Xb1 n5 b1 vdd 0 inv k=1
+Xb2 b1 out vdd 0 inv k=4
+CL out 0 100f
+Vdd vdd 0 5
+Vctrl vctrl 0 2.5
+Ven en 0 pwl(0 0 20n 0 21n 5)
+.control
+foreach v 1.5 2 2.5 3 3.5 4 4.5 5
+  alter vctrl dc = $v
+  tran 0.1n 2u
+  meas tran t5 trig v(out) val=2.5 rise=3 targ v(out) val=2.5 rise=8
+  let fmhz = 5/t5/1e6
+  meas tran idd avg i(vdd) from=100n to=2u
+  let pmw = -5*idd*1000
+  echo "RESULT vctrl=$v freq_MHz=$&fmhz power_mW=$&pmw"
+end
+.endc
+.end
