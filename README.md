@@ -1,11 +1,13 @@
 # OS0281 — Current-Starved Ring VCO with Divide-by-16
 
-![process](https://img.shields.io/badge/process-SCL%20C1D%201.2%20%C2%B5m-blue)
-![die](https://img.shields.io/badge/die-1.00%20mm%20%C3%97%201.00%20mm-green)
-![drc](https://img.shields.io/badge/DRC-0%20violations-brightgreen)
-![lvs](https://img.shields.io/badge/LVS-match-brightgreen)
-![status](https://img.shields.io/badge/status-tapeout%20package%20ready-orange)
-![verify](https://github.com/rpradeep1503-sudo/OS0281-VCO/actions/workflows/verify.yml/badge.svg)
+![process](https://img.shields.io/badge/process-SCL%20C1D%201.2%20%C2%B5m-blue?style=flat-square)
+![die](https://img.shields.io/badge/die-1.00%20mm%20%C3%97%201.00%20mm-green?style=flat-square)
+![output](https://img.shields.io/badge/output-1.90--12.05%20MHz-blueviolet?style=flat-square)
+![DRC](https://img.shields.io/badge/DRC-0%20violations-brightgreen?style=flat-square)
+![LVS](https://img.shields.io/badge/LVS-match-brightgreen?style=flat-square)
+![verify](https://github.com/rpradeep1503-sudo/OS0281-VCO/actions/workflows/verify.yml/badge.svg?branch=main)
+![license](https://img.shields.io/badge/license-CERN--OHL--W--2.0-lightgrey?style=flat-square)
+![status](https://img.shields.io/badge/status-tapeout%20v0-orange?style=flat-square)
 
 An open-source analog/mixed-signal test chip designed for the **NIELIT/SCL 1.2 µm
 open-source silicon shuttle** (silicon number **OS0281**).
