@@ -5,6 +5,7 @@
 ![drc](https://img.shields.io/badge/DRC-0%20violations-brightgreen)
 ![lvs](https://img.shields.io/badge/LVS-match-brightgreen)
 ![status](https://img.shields.io/badge/status-tapeout%20package%20ready-orange)
+![verify](https://github.com/rpradeep1503-sudo/OS0281-VCO/actions/workflows/verify.yml/badge.svg)
 
 An open-source analog/mixed-signal test chip designed for the **NIELIT/SCL 1.2 µm
 open-source silicon shuttle** (silicon number **OS0281**).
