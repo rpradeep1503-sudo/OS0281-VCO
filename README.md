@@ -38,6 +38,13 @@ SCL 1 mm × 1 mm pad frame.
 
 ## Block diagram
 
+## Layout
+
+![Full die](docs/images/30-layout-full.png)
+*OS0281 die, 1.00 mm × 1.00 mm.*
+
+![Pad corner](docs/images/31-layout-pads.png)
+*Silicon-number marking and SCL orientation logo.*
 ![OS0281 block diagram](docs/images/architecture.svg)
 
 Signal chain: `VCTRL` sets the bias current of the current-starved inverter
